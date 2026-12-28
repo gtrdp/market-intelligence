@@ -144,6 +144,3 @@ Semua data demo ada di `src/data/aksaraPulseData.ts`. Untuk mengubah skenario (m
 | Dokumen | Isi |
 | :--- | :--- |
 | [`dokumentasi_sistem_intelijen_pasar.md`](docs/dokumentasi_sistem_intelijen_pasar.md) ([PDF](docs/dokumentasi_sistem_intelijen_pasar.pdf)) | Dokumentasi sistem lengkap: arsitektur, model data, metodologi analitik, privasi, skenario demo |
-| [`spesifikasi_teknis_rencana_pengembangan_aksara_pulse.md`](docs/spesifikasi_teknis_rencana_pengembangan_aksara_pulse.md) | Rencana pengembangan: *pipeline* Elasticsearch dan POS, penyaringan komersial, strategi pemasaran, *roadmap* 12 minggu |
-| [`aksara_pulse_retail_media_trend_intelligence_dashboard.html`](docs/aksara_pulse_retail_media_trend_intelligence_dashboard.html) | Purwarupa dasbor dalam satu berkas HTML |
-| `docs/Berita Indonesia-*.json` | Ekspor dasbor Grafana untuk analitik berita daring |

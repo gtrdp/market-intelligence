@@ -4,14 +4,19 @@
 
 *Market Intelligence through Fusion of Social Media Analytics and Aggregated SME Point-of-Sales Data for Brand Marketing Strategy*
 
+**Inventor:**
+
+1. Guntur Dharma Putra
+2. Widyawan
+3. Eddy Nurmanto
+
+**Repositori kode sumber:** <https://github.com/gtrdp/market-intelligence>
+
 | Atribut | Keterangan |
 | :--- | :--- |
-| Nama paket | `sme-market-intel-dashboard` v1.0.0 |
-| Status | *Proof of Concept* (POC): dasbor interaktif dengan data sintetis |
+| Repositori | [github.com/gtrdp/market-intelligence](https://github.com/gtrdp/market-intelligence) |
 | Basis kode | Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS 4, Chart.js 4 |
 | Bahasa antarmuka | Bahasa Indonesia |
-| Cakupan wilayah demo | DI Yogyakarta, Jawa Tengah, Jawa Timur |
-| Skenario demo | Kategori Minuman Kemasan & Kopi Sachet, lima merek anonim (Merek A–E) |
 
 ---
 
@@ -31,7 +36,7 @@
 12. [API](#12-api)
 13. [Instalasi dan Menjalankan Aplikasi](#13-instalasi-dan-menjalankan-aplikasi)
 14. [Panduan Pengembangan](#14-panduan-pengembangan)
-15. [Keterkaitan dengan Artefak Lain di `docs/`](#15-keterkaitan-dengan-artefak-lain-di-docs)
+15. [Keterkaitan dengan Artefak Pendahulu](#15-keterkaitan-dengan-artefak-pendahulu)
 16. [Keterbatasan yang Diketahui](#16-keterbatasan-yang-diketahui)
 17. [Peta Jalan Menuju Produksi](#17-peta-jalan-menuju-produksi)
 18. [Glosarium](#18-glosarium)
@@ -269,7 +274,7 @@ Didefinisikan di `DATA_COVERAGE` (`src/data/aksaraPulseData.ts`):
 ### 5.2 Struktur Direktori
 
 ```
-primestep/
+market-intelligence/
 ├── README.md
 ├── package.json                 # skrip dev/build/start/lint & dependensi
 ├── next.config.ts               # reactStrictMode: true
@@ -277,10 +282,8 @@ primestep/
 ├── eslint.config.mjs
 ├── postcss.config.mjs
 ├── docs/
-│   ├── dokumentasi_sistem_intelijen_pasar.md          # dokumen ini
-│   ├── spesifikasi_teknis_rencana_pengembangan_aksara_pulse.md
-│   ├── aksara_pulse_retail_media_trend_intelligence_dashboard.html
-│   └── Berita Indonesia-*.json                        # ekspor dasbor Grafana (media)
+│   ├── dokumentasi_sistem_intelijen_pasar.md   # dokumen ini (sumber)
+│   └── dokumentasi_sistem_intelijen_pasar.pdf  # dokumen ini (versi PDF)
 └── src/
     ├── app/
     │   ├── layout.tsx           # root layout, font, metadata, tema gelap
@@ -975,7 +978,11 @@ Seluruh data dasbor saat ini dimuat dari modul statis di sisi klien. Belum ada e
 
 ### 13.2 Mode Pengembangan
 
+Kode sumber tersedia di <https://github.com/gtrdp/market-intelligence>.
+
 ```bash
+git clone https://github.com/gtrdp/market-intelligence.git
+cd market-intelligence
 npm install
 npm run dev        # next dev --turbopack
 ```
@@ -1063,7 +1070,9 @@ Konsistensi warna semantik (biru = media, hijau = penjualan) dijaga di semua gra
 
 ---
 
-## 15. Keterkaitan dengan Artefak Lain di `docs/`
+## 15. Keterkaitan dengan Artefak Pendahulu
+
+Artefak berikut adalah bahan rujukan dari tahap konsep. Artefak-artefak ini tidak disertakan di repositori ini.
 
 | Artefak | Isi | Hubungan dengan Sistem Ini |
 | :--- | :--- | :--- |
